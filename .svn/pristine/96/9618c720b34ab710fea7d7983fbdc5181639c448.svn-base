@@ -1,0 +1,32 @@
+@charset "UTF-8";
+
+.four_inputfields{
+	
+}
+
+.four_inputfields .form-control:disabled {
+    background-color: #bedfe3;
+}
+
+.four_inputfields select, input{
+	height: 30px
+}
+
+.four_inputfields input[type="text"],
+.four_inputfields input[type="password"],
+.four_inputfields input[type="email"],
+.four_inputfields input[type="tel"],
+.four_inputfields input[type="file"],
+.four_inputfields input[type="date"],
+.four_inputfields select,
+.four_inputfields textarea {
+    width:98%; /* Ensure the width does not exceed 217px */
+    min-width: 98%;
+}
+.four_inputfields select{
+	padding: 0px 6px;
+}
+
+.four_inputfields form .col-2{
+/* 	padding-left: unset; */
+}

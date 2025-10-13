@@ -1,0 +1,551 @@
+@charset "UTF-8";
+
+/* by Ganesh */
+
+:root {
+    --light-color: #edf1ff;
+    --inside-cord-bg: #f7f9ff;
+}
+
+body{
+	background: white !important;
+}
+.content{
+	min-height: unset;
+}
+.content.w-100{
+	width: calc(100% - 250px) !important;
+}
+.content.w-100.open{
+	width: 100% !important;
+}
+.card{
+	margin: 6px;
+}
+.card.card_shadow{
+/* 	box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px; */
+	
+/* 	background: linear-gradient(135deg, #e6f2ff 0%, #cce5ff 100%); */
+    border: 1px solid #99ccff;
+    border-radius: 8px;
+}
+.card .Heading{
+	text-align: center;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.card .CardValue{
+	text-align: center;
+    font-size: 20px;
+    font-weight: 700;
+    color: #002151;
+}
+
+.bg-light, .sidebar {
+    background-color: var(--light-color) !important;
+}
+.card .pageHeading{
+	border-bottom: unset !important ;
+	font-weight: 900;
+    color: #002151;
+    
+    font-size: 18px;
+}
+#borderId {
+    background-color: var(--inside-cord-bg);
+}
+#borderId ul{
+	border: unset;
+	gap: 8px;
+	margin: 4px 0px 6px 0px !important;
+}
+#borderId .nav.nav-tabs li a.nav-link{
+	border-radius: 7px;
+    padding: 6px 36px;
+    font-size: 20px;
+    text-align: center;
+    margin-bottom: unset;
+}
+
+#borderId .nav.nav-tabs li a.nav-link:not(.active){
+	background: #e4f0f7;
+}
+
+#borderId .nav.nav-tabs li a.nav-link:not(.active):hover{
+	isolation: isolate;
+    border: solid 1px #d1eeff;
+    background: #d1eeff;
+}
+
+
+
+#borderId .nav-tabs .nav-link.active:hover {
+    isolation: unset;
+    border: unset;
+    background: #0d6efd;
+    color: white;
+}
+
+#borderId .nav.nav-tabs li a.nav-link1{
+	border-radius: 7px;
+    padding: 4px 36px;
+    font-size: 20px;
+    text-align: center;
+    margin-bottom: unset;
+}
+
+#borderId .nav.nav-tabs li a.nav-link1:not(.active){
+	background: #e4f0f7;
+}
+
+#borderId .nav.nav-tabs li a.nav-link1:not(.active):hover{
+	isolation: isolate;
+    border: solid 1px #d1eeff;
+    background: #d1eeff;
+}
+
+
+
+#borderId .nav-tabs .nav-link1.active:hover {
+    isolation: unset;
+    border: unset;
+    background: #0d6efd;
+    color: white;
+}
+
+#borderId label {
+    font-size: 14px;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #002151;
+}
+.back-to-top{
+	display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.form-control {
+    height: 34px;
+}
+button[type="submit"].btn.btn-primary {
+    padding: 4px 40px !important;
+    background: #009cff;
+    border: #009cff;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+#monthPicker, #fromDate, #toDate, #singleDate {
+/*     width: 240px; */
+}
+
+.card .table-responsive table{
+	display: inline-table;
+	width: 100%;
+	margin-bottom: 0px;
+}
+
+.table-responsive .listDiv > div:first-child{
+	width: 100% !important;
+}
+
+.card .table-responsive table thead tr th{
+	position: sticky;
+    top: -2px;
+    padding: 10px 20px;
+    white-space: nowrap;
+    background: #b7e1fb;
+    color: #000000;
+    font-weight: 500;
+    
+    padding: 2px 2px;
+    font-size: 12px;
+}
+
+.card .table-responsive table tfoot tr th{
+	background: #b7e1fb !important;
+    color: #000000 !important;
+    font-weight: 500;
+}
+
+.card .table-responsive table tbody tr td{
+	white-space: nowrap;
+	font-size: 15px;
+	color: #002863 !important;
+	
+	font-size: 12px;
+    padding: 2px 2px;
+}
+
+
+/* page name == Smart Meters DC RC Details Report */
+.radio-inline{
+	cursor: pointer;
+	margin: 0px 16px;
+	vertical-align: middle;
+}
+#borderId select{
+    height: 38px;
+    padding: 0px 4px;
+    border-radius: 8px;
+    font-size: 14px;
+}
+#borderId form{
+	display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.card input[type="date"], .selectDateInput#monthYear, #monYear{
+	height: 38px;
+    padding: 0px 4px;
+    border-radius: 8px;
+    font-size: 14px;
+    border: solid 1px #000459;
+}
+
+#borderId select:disabled{
+	border: solid 1px #e1e1e1;
+    background: #f9f9f9;
+}
+#borderId select:not(:disabled){
+    border: solid 1px #9bd9ff;
+}
+
+.row.element{
+	margin: 8px 15px 8px 15px;
+    border: unset;
+    background: unset;
+}
+
+.row.element button{
+	border: unset;
+    background: #0d6efd;
+    padding: 8px 18px;
+    font-weight: 500;
+    border-radius: 6px;
+    color: white;
+    
+    padding: 4px 18px;
+    font-size: 14px;
+}
+button.dwnExcel{
+    background: #009cff !important;
+}
+
+/* th {
+    background-color: rgb(0 156 255) !important;
+} */
+
+.card .table-responsive table th{
+	font-family: system-ui !important;
+	border: 1px solid #8ccff9 !important;
+	
+	font-size: 13px;
+    padding: 4px 18px;
+}
+
+.card .table-responsive table tr{
+	background: white !important;
+}
+
+.card .table-responsive table tr:nth-child(even){
+	background: #ebf7ff !important;
+}
+
+thead.tbl-header tr th{
+	position: sticky;
+    top: -2;
+}
+.sidebar .navbar .dropdown-item {
+    padding-left: 70px;
+} 
+.sidebar .navbar .navbar-nav .nav-link{
+	padding: 7px 4px;
+}
+.card .table-responsive{
+	max-height: 70vh;
+}
+
+.tableResponsiveStyle{
+    max-height: 56vh;
+    overflow: auto;
+}
+
+.CanvasGraphLoad{
+	width:100% !important; height:100% !important; max-width:1700px; max-height:750px; background-color: #fff;
+}
+@media only screen and (min-width: 1920px){
+.CanvasGraphLoad{
+	height:100% !important;
+}
+}
+.navbar-nav .dropdown-menu {
+    position: static;
+    /*border-left: solid 2px #009cff !important;*/
+    margin-left: 22px;
+    border-radius: unset;
+    padding: unset;
+}
+.dropdown-item:hover, .dropdown-item:focus {
+    color: #1e2125;
+    background-color: #ffffff;
+}
+
+.sidebar .navbar .dropdown-item {
+    padding-left: 10px;
+}
+
+.sidebar .navbar .dropdown-item:before {
+    content: "• ";
+    margin-right: 0px;
+    font-size: 20px;
+    line-height: 0px;
+    color: #0e0f0f;
+    vertical-align: middle;
+}
+.sidebar .navbar .dropdown-item:hover, .sidebar .navbar .dropdown-item:focus{
+    color:  #009cff !important;
+}
+.sidebar .navbar .dropdown-item:hover::before, .sidebar .navbar .dropdown-item:focus::before{
+    color:  #009cff !important;
+}
+
+/* this is for submit size decreasing starting ===================================== */
+
+.radioClass{
+	height: 14px;
+    width: 14px;
+}
+#borderId label{
+	margin-bottom: 0px;
+}
+
+div:has(> form .radio-inline){
+	margin: 10px !important;
+}
+
+.row:has(> .submitBtn), .row:has(>.col-md-2 .btn.btn-primary){
+	margin: 6px;
+    align-items: flex-end;
+}
+.card-body {
+    padding: 8px;
+}
+.card .card-body .row:has(> .col-md-4){
+	margin: 8px;
+}
+
+
+@media (min-width: 768px){
+.card .card-body .row .col-md-2{
+	width: 12%;
+	padding: 0px 2px;
+}
+
+.card .card-body .row .col-md-4 {
+    width: 25%;
+}
+}
+#borderId {
+    padding: 0.01em 2px;
+    margin: 8px 0;
+}
+
+.mt-3, .mt-2 {
+    margin-top: 0px !important;
+}
+
+.pt-2, .p-4, .pt-3{
+	padding: 0px !important;
+}
+/* this is for submit size decreasing Ending ===================================== */
+
+.submitBtn{ /* button placing in right end */
+}
+
+
+div:has(> form .radio-inline) {
+	margin: 6px !important;
+}
+
+#borderId select {
+    height: 30px;
+    padding: 0px 4px;
+    border-radius: 4px;
+    font-size: 14px;
+}
+.row:has(> div .dwnExcel){
+    margin: 8px 0px;
+}
+div:has(> .dwnExcel){
+    padding: unset;
+    margin: unset !important;
+}
+
+div:has(> .labelFonts){
+    text-align: justify;
+}
+
+.TableHeading{
+	text-align: center;
+    padding: 4px;
+    font-weight: 700;
+}
+
+.tableBg{
+	padding: 0px;
+    background: #b7e1fb;
+    margin: 6px 0px;
+}
+
+
+
+/* ========================== this is for prepaid Config  ========================== */
+:root{
+	--Bg00_bg_color: #00588e ;
+	--Bg00_Text_color: white;
+	
+	--Bg01_bg_color: #37b3ff ;
+	--Bg01_Text_color: #002151;
+	
+	--Bg02_bg_color: #7dccfd;
+	--Bg02_Text_color: #002151;
+	
+	--Bg04_bg_color: #b2e0fd; /*  #57a7ef */
+	--Bg04_Text_color: #002151;
+	
+/* 	------------------------------------------------------------- */
+	
+	--Bg00_bg_color: #146ec8 ;
+	--Bg00_Text_color: #f6f6f6;
+	
+	--Bg01_bg_color: #99d6ff ;
+	--Bg01_Text_color: #003380;
+	
+	--Bg02_bg_color: #b2e7ff;
+	--Bg02_Text_color: #004488;
+	
+	--Bg04_bg_color: #d4f0fd; /*  #57a7ef */
+	--Bg04_Text_color: #004488;
+	
+}
+.tableBg.Bg00, .tableBg.Bg00 .table-responsive table thead tr th{
+	background: var(--Bg00_bg_color);
+	color: var(--Bg00_Text_color);
+}
+
+.tableBg.Bg01, .tableBg.Bg01 .table-responsive table thead tr th{
+	background: var(--Bg01_bg_color);
+	color: var(--Bg01_Text_color);
+}
+
+.tableBg.Bg02 , .tableBg.Bg02 .table-responsive table thead tr th{
+	background: var(--Bg02_bg_color);
+    color: var(--Bg02_Text_color);
+}
+
+.tableBg.Bg01 .table-responsive table th{
+	border: 1px solid #d3edfd  !important;
+}
+
+.tableBg.Bg02 .table-responsive table th, .tableBg.Bg03 .table-responsive table th{
+	border: 1px solid white !important;
+}
+
+.tableBg.Bg04 .table-responsive table th{
+	border: 1px solid white  !important;
+}
+
+.tableBg.Bg03 , .tableBg.Bg03 .table-responsive table thead tr th{
+	background: var(--Bg02_bg_color);
+    color: var(--Bg02_Text_color);
+}
+
+.tableBg.Bg04 , .tableBg.Bg04 .table-responsive table thead tr th{
+	background: var(--Bg04_bg_color);
+    color: var(--Bg04_Text_color);
+}
+
+
+/* ========================== this is for prepaid Config end  ========================== */
+
+/*========================================== this is for chats ========================================== */
+@media (prefers-color-scheme: dark) {
+    :root {
+/*         --highcharts-color-1: #00e272; */
+/*         --highcharts-color-2: #efdf00; */
+        --highcharts-background-color: #ebf7ff;
+/*         --highcharts-neutral-color-100: #ffffff; */
+        --highcharts-neutral-color-80: #002151;
+/*         --highcharts-neutral-color-60: #a1a1a1; */
+/*         --highcharts-neutral-color-40: #727272; */
+/*         --highcharts-neutral-color-20: #434343; */
+/*         --highcharts-neutral-color-10: #2c2c2c; */
+/*         --highcharts-neutral-color-5: #202020; */
+/*         --highcharts-neutral-color-3: #1b1b1b; */
+/*         --highcharts-highlight-color-100: #2caffe; */
+/*         --highcharts-highlight-color-80: #2790cf; */
+/*         --highcharts-highlight-color-60: #2271a0; */
+/*         --highcharts-highlight-color-20: #193343; */
+/*         --highcharts-highlight-color-10: #16242b; */
+    }
+}
+.highcharts-figure,
+.highcharts-data-table table {
+    margin: 0em auto;
+}
+
+.highcharts-data-table table {
+    font-family: Verdana, sans-serif;
+    border-collapse: collapse;
+    border: 1px solid var(--highcharts-neutral-color-10, #e6e6e6);
+    margin: 10px auto;
+    text-align: center;
+    width: 100%;
+    max-width: 500px;
+}
+
+.highcharts-data-table caption {
+    padding: 1em 0;
+    font-size: 1.2em;
+    color: var(--highcharts-neutral-color-60, #666);
+}
+
+.highcharts-data-table th {
+    font-weight: 600;
+    padding: 0.5em;
+}
+
+.highcharts-data-table td,
+.highcharts-data-table th,
+.highcharts-data-table caption {
+    padding: 0.5em;
+}
+
+.highcharts-data-table thead tr,
+.highcharts-data-table tbody tr:nth-child(even) {
+    background: var(--highcharts-neutral-color-3, #f7f7f7);
+}
+
+.highcharts-description {
+    margin: 0.3rem 10px;
+}
+
+.highcharts-figure #container{
+	height: 300px;
+}
+.highcharts-credits{
+	display: none;
+}
+
+
+
+
+
+
+
+
+
+

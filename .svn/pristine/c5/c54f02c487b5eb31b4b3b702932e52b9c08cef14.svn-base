@@ -1,0 +1,94 @@
+@charset "UTF-8";
+#main.selectPTRFailedDates{
+	margin-top: 24px;
+}
+
+.tittle_for_Select_date{
+	color: #06455a;
+	font-size: 20px;
+    font-weight: 600;
+}
+
+input, select, textarea {
+    color: #0a0230;
+}
+input[type="button"].newButtonStyle,button.newButtonStyle,button.newButtonStyle.home{
+	width: 200px;
+    border-radius: 8px;
+    width: unset;
+    padding: unset;
+    height: fit-content;
+    margin: unset;
+    line-height: unset;
+    border: unset;
+    letter-spacing: unset;
+    box-shadow: unset;
+    color: white !important;
+    padding: 6px 24px;
+    font-weight: 500;
+    font-size: 16px;
+    font-family: system-ui;
+    text-transform: unset;
+}
+button.newButtonStyle.home{
+	background: #006b8f;
+}
+button.newButtonStyle.backbtn{
+	background: #006b8f;
+    color: #ffffff !important;
+}
+button.newButtonStyle.backbtn:hover{
+	background: #01516c;
+}
+
+
+
+button.newButtonStyle.btn-secondary {
+	background: #28a745;
+    color: #ffffff !important;
+}
+button.newButtonStyle.btn-secondary:hover {
+	background: #188430;
+}
+button.backbtn.btn.btn-success.submit {
+	background: #28a745;
+    color: #ffffff !important;
+}
+button.backbtn.btn.btn-success.submit:hover {
+	background: #188430;
+}
+.ptrHistorySubmit, .submit,.btn.btn-success{
+	background: #28a745;
+    color: #ffffff !important;
+}
+.ptrHistorySubmit, .submit,.btn.btn-success{
+	background: #188430;
+}
+
+
+
+
+.selectPTRFailedDates .mat-div input{
+	border: solid 1px #032b38;
+}
+
+.selectPTRFailedDates label{
+	color: #072b51;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

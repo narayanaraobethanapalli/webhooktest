@@ -1,0 +1,34 @@
+@charset "UTF-8";
+@media (max-width: 767px){
+	
+	
+.content.w-100 {
+    width: 100% !important;
+}
+.headerTittle h3{
+	display: none;
+}
+.navbar i.fa-hashtag{
+	display: none;
+}
+
+.footer .row div{
+	font-size: 10px;
+	width: fit-content;
+}
+/* .card .card-body .row:has(> .col-md-4) */
+
+.col-md-2:has(> .btn-primary){
+	margin: 8px;
+	display: flex;
+	justify-content: center !important;
+}
+
+
+
+
+}
+
+.col-md-2:has(> .btn-primary){
+	margin-top: 8px;
+}

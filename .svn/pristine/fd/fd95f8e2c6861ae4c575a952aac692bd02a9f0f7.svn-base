@@ -1,0 +1,511 @@
+.tistle{
+	padding:0px;
+	font-size: 24px;
+    text-align: center;
+    font-weight: 600;
+    background-color: #0096c7;
+    padding: 26px;
+    color: #ffffff;
+}
+
+.top-bar-block button{
+	height:auto;
+	padding:10px;
+    color: #000;
+    background: #006b8f;
+    color: white;
+    transition: all 0.24s ease-in-out;
+    text-decoration: none;
+}
+
+.top-bar-block button:hover {
+    color: #000;
+    background: #005470;
+    color: white;
+    transition: all 0.24s ease-in-out;
+    text-decoration: none;
+}
+
+button.close_btn {
+	width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    font-size: 18px;
+    padding: unset;
+    border: none;
+    background: #026080;
+}
+.header_close{
+	position: absolute;
+    z-index: 1;
+    right: 0px;
+    margin: 6px;
+}
+
+.containerlogin {
+    border-radius: 5px;
+    border: unset;
+    
+    max-width: 368px;
+}
+
+.loginpages .page {
+/*     padding: 20px 30px; */
+    background: unset;
+}
+.userinputgroup{
+    padding: 2px 3px;
+    position: relative;
+    display: grid;
+    margin: 12px 0px;
+}
+.userinputgroup span{
+   color: #04203c;
+   text-align: left;
+   font-size: 16px;
+   margin-bottom: 4px;
+}
+.userInput{
+	height: 38px;
+    border-radius: unset !important;
+    width: 100%;
+    font-size: 14px;
+    padding: 0px 34px;
+    border: unset;
+    border-bottom: solid 1px #cccccc !important;
+}
+.userInput#pwd{
+	background-color: unset;
+}
+
+.userInput::placeholder{
+	 opacity: 0.5;
+}
+
+.fontawesome_icons{
+   	position: absolute;
+    top: 40px;
+    font-size: 17px;
+    opacity: 0.6;
+    color: #04203c;
+    padding: 0px 10px;
+}
+.forgot_link{
+	text-align:end;
+	font-size: 14px;
+	margin-top: 10px;
+}
+
+a.forgot_text {
+    color: #2e2ef4 !important;
+    text-decoration: unset !important;
+}
+
+span.Captcha {
+    color: black !important;
+    top: unset !important;
+    font-size: 18px !important;
+    letter-spacing: 6px;
+    font-weight: 600;
+}
+.Inputcaptcha{
+	display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+}
+i#reset.fontawesome_icons , i#resetHt.fontawesome_icons{
+    width: unset;
+    padding: unset;
+    top: 17px;
+    right: 15px;
+    background-color: unset;
+}
+.Wront_answer{
+	color: #9a9a9a !important;
+}
+select.loginSelect{
+	display: block;
+    width: 66px;
+/*     height: 38px !important; */
+    background: var(--Headers-background-color);
+    border-radius: 12px;
+    color: white;
+    font-weight: 600;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    padding: 0px 12px;
+}
+
+select.loginSelect option{
+    background-color: #e4e4e4;
+    color: #002a38;
+}
+.control-group.row{
+	    align-items: center;
+}
+.registerationHeader {
+    color: #000000;
+}
+
+.registerationHeader h3 {
+    border-bottom: 1px solid #006b8f;
+}
+
+@media (max-width: 575px) {
+    #forGotPwdModal .modal-content.forgotpassword {
+        width: 100%;
+    }
+}
+@media (max-width: 575px) {
+    #forGotPwdModal .modal-content.forgotpassword label {
+        text-align:unset !important;
+    }
+}
+
+/* for forot users */
+
+#mobileText1{
+	color: black;
+}
+#retrivePassword, #retriveUserName {
+    right:unset !important;
+}
+
+#retriveUserName.forgot-btn-sub{
+    top: unset;
+}
+
+/* for user names   */
+
+#clntDtls1 table tr td ,#clntDtls1 table tr th{
+	color: black !important;
+	border: 1px solid #dfd9d9 !important;
+}
+
+.foruserpassword.radio-btn {
+    color: #000000;
+}
+#forgotActionss label, #mobileLoginActions label {
+    color: #fff;
+}
+.errorMsg {
+    color: black;
+    font-size: 14px;
+}
+
+#errorMsgPwd {
+    top:unset;
+}
+.Registerbtn{
+	padding: 6px 14px;
+    border: none;
+    border-radius: 8px;
+}
+.reg-login-block a {
+    margin-right:unset;
+}
+.lt-ht{
+	color: black;
+}
+
+.errorText{
+	width: 100%;
+	display: flex;
+	justify-content: center;
+}
+
+.form-horizontal#loginFormLT, .form-horizontal#loginFormHT{
+	padding: 20px 30px;
+}
+
+/* for login form select options */
+
+/* .loginSelect */
+
+
+.loginSelect ul {
+	list-style: none;
+	margin: 0;
+}
+
+.loginSelect li {
+	padding: 8px 24px;
+    color: #fff;
+    background: #006b8f;
+    display: block;
+    position: relative;
+    text-decoration: none;
+}
+
+.loginSelect ul li ul li{
+	width: 160px;
+    padding: 7px 14px;
+    background-color : white;
+	color: #333;;
+	border-top: 1px dashed #cecdcd;
+}
+.loginSelect ul li a {
+  color: white;
+}
+  
+.loginSelect ul li ul li a {
+  color: #333;
+}
+.loginSelect ul li ul li:hover a {
+  color: white;
+}
+
+
+.loginSelect li:hover {
+	background: #005470;
+	cursor: pointer;
+}
+
+.loginSelect ul li ul li:hover{
+	background: #005470;
+	
+}
+
+.loginSelect ul li ul {
+	background: orange;
+	visibility: hidden;
+  	opacity: 0;
+	position: absolute;
+	left: 0;
+  	display: none;
+  	border-top: 1px solid #2fadb9;
+    box-shadow: 0 4px 5px 0 rgba(0, 0, 0, 0.14), 0 1px 10px 0 rgba(0, 0, 0, 0.12), 0 2px 4px -1px rgba(0, 0, 0, 0.3);
+}
+
+.loginSelect ul li:hover > ul,
+.loginSelect ul li:focus-within > ul, /* this is the line we add */
+.loginSelect ul li ul:hover {
+  visibility: visible;
+  opacity: 1;
+  display: block;
+}
+
+.loginSelect{
+	position: relative;
+    display: block;
+    z-index: 100;
+    margin-top: 24px;
+}
+.top-bar-block .loginSelect ul{
+	padding: unset;
+}
+
+.loginSelect .dropdown {
+	margin-top: 8px;
+}
+
+.loginSelect ul li ul li:focus a:not([href]):not([tabindex]),.loginSelect ul li ul li:hover a:not([href]):not([tabindex]){
+	color:  white;
+}
+
+.loginSelect a:not([href]):not([tabindex]){
+	color: #333;
+}
+
+@media (max-width: 767px) {
+    .loginSelect li:nth-child(3) {
+        position: unset;
+        top: unset;
+    }
+    .loginSelect ul li ul{
+    	right :0px;
+    	left: unset;
+    }
+}
+
+
+/* for mobile number regisC */
+
+/* forgot-block modal fade open */
+
+.forgot-block.modal::after {
+    background: rgba(0, 0, 0, 0.9);
+    position: absolute;
+    display: block;
+    left: 0;
+    top: 0;
+    content: "";
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+}
+
+.forgot-block.modal{
+	top: 0% !important;
+    height: 100vh;
+    max-height: 100%;
+}
+
+#clntDtls1 table tbody tr td a{
+	color: #000000 !important;
+}
+
+
+
+
+
+
+
+
+/* this is for costumization */
+.auth-box {
+    padding: unset;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+#loginDiv{
+	overflow: hidden;
+	border-radius: 8px;
+}
+.logingHeader{
+	background: #cdc1ff;
+	height: 70px;
+}
+.logingHeader .col-md-12{
+	display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.logingHeader .col-md-12 h3{
+	color: #04203c;
+	margin: unset;
+}
+
+section.login.p-fixed.d-flex.text-center.bg-primary.common-img-bg {
+    background: white !important;
+    background-image: url(/new/images/newTheme2024/SM.png) !important;
+    background-image: url(/images/logos/smartMeterBG.jpg) !important;
+    background-image:unset !important;
+/*     /smartmeters_web/resources/static/images/logos/smartMeterBG.jpg */
+    background-repeat: no-repeat !important;
+    background-position: center;
+    background-size: cover !important;
+}
+/* waves-effect text-center m-b-20 loginbtn */
+.loginbtn.btn-primary {
+    background-color: #04203c;
+}
+.loginbtn.btn-primary:hover {
+    background-color: #11406f;
+}
+
+
+/* custom by Ganesh */
+.LogoTittle{
+	color: black;
+	display: flex;
+    flex-direction: column;
+    padding: 12px;
+    gap: 6px;
+    align-items: center;
+}
+
+.LogoTittle img{
+	height: 50px;
+	margin-bottom: 10px;
+}
+.LogoTittle .tittle{
+	font-size: 24px;
+    font-weight: 600;
+}
+.LogoTittle .subtittle{
+	color: #c1c1c1;
+    font-size: 13px;
+}
+
+.userinputgroup span {
+    color: #374151;
+    font-size: 14px;
+}
+
+.userInput, .CaptchaInput {
+    height: 46px;
+    border-radius: 7px !important;
+    font-size: 13px;
+    border: solid 1px #e5e7eb !important;
+}
+
+.fontawesome_icons {
+    top: 43px;
+}
+.captch-mobile-block{
+	display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 12px;
+}
+.captch-mobile-block #captchResetId{
+	margin-left: 16px;
+    background: white;
+    border: solid 1px #e5e7eb;
+    border-radius: 8px;
+}
+.CaptchaInput{
+    text-align: center;
+}
+
+.optInput{
+	width: 221px;
+    margin: 5px;
+    border-radius: 9px;
+    height: 46px;
+    text-align: center;
+    border: solid #d7d7d7 1px;
+}
+.loginPageTittle{
+	padding: 30px;
+    text-align: center;
+    background: white;
+    font-size: 30px;
+    font-weight: 700;
+    color: #002f6d;
+}
+section.login{
+	min-height: unset;
+	height: 80%;
+}
+
+body{
+	background: white;
+}
+
+@media (max-width: 767px){
+.loginImg{
+	display: none;
+}
+
+.loginPageTittle {
+    font-size: 20px;
+}
+.login .container{
+	max-width: 90% !important;
+}
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

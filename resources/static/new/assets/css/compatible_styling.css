@@ -1,0 +1,42 @@
+@media only screen and (max-width: 736px)
+{
+	#autosizetext
+	{
+		height: 70px;
+	}
+	.main_tiles h2
+	{
+		font-size: 1.5em;
+	}
+	.cate_tiles h2
+	{
+		font-size: 1.1em;
+	}
+}
+#eye_show , #eye_hide
+{
+	margin: 2px; padding: 6px; height: auto;
+}
+
+#pwd
+{
+	border: none; background-color: #e8f0fe; 
+}
+ .form-control
+ {
+ 	 background-color: #e8f0fe; border: none;
+ } 
+.input-group
+{
+	background-color: #e8f0fe; border: 1px solid #cccccc;
+}
+#eye_hide { display: none;}
+
+.row
+{
+	overflow: scroll;
+	
+}
+.row::-webkit-scrollbar {
+    display: none;
+}

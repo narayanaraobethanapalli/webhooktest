@@ -1,0 +1,456 @@
+    .box{
+border: 1px solid #DEDEDE;
+border-radius: 6px 6px 6px 6px;
+-webkit-border-radius:3px;
+-moz-border-radius:3px;
+margin-top: 10px; 
+margin-bottom: 10px ;
+box-shadow: 0 0 10px rgba(189, 189, 189, 0.4);
+-webkit-box-shadow: 0 0 10px rgba(189, 189, 189, 0.4);
+-moz-box-shadow: 0 0 10px rgba(189, 189, 189, 0.4);
+}
+
+.box-header{
+border:none; 
+border-bottom: 1px solid #fff;
+border-radius:3px 3px 0 0;
+-webkit-border-radius:3px 3px 0 0;
+-moz-border-radius:3px 3px 0 0;
+height:12px;
+min-height:12px;
+margin-bottom: 0;
+cursor:move;
+font-weight:bold;
+font-size:12px;
+background: -moz-linear-gradient(top,  rgba(255,255,255,0) 0%, rgba(219,245,247,0.5) 100%);
+background: -webkit-gradient(linear, left top, left bottom, color-stop(0%,rgba(255,255,255,0)), color-stop(100%,rgba(219,245,247,0.5)));
+background: -webkit-linear-gradient(top,  rgba(255,255,255,0) 0%,rgba(219,245,247,0.5) 100%);
+background: -o-linear-gradient(top,  rgba(255,255,255,0) 0%,rgba(219,245,247,0.5) 100%);
+background: -ms-linear-gradient(top,  rgba(255,255,255,0) 0%,rgba(219,245,247,0.5) 100%);
+background: linear-gradient(to bottom,  rgba(255,255,255,0) 0%,rgba(219,245,247,0.5) 100%);
+filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#00ffffff', endColorstr='#1acccccc',GradientType=0 );
+height:20px;
+}
+
+.box-header h2{
+font-size:13px;
+width:auto;
+clear:none;
+float:left;
+line-height:25px;
+}
+.box-header h3{
+font-size:13px;
+width:auto;
+clear:none;
+float:left;
+line-height:25px;
+}
+.box-header h2 > i{
+margin-top:1px;
+}
+.box-icon{
+float:right;
+}
+.box-icon a{
+ clear: none;
+    float: left;
+    height: 15px;
+    margin: -1px 2px 0;
+    width: 2px;
+}
+.box-icon a i{
+margin-left:-5.5px;
+}
+.box-content{
+padding:10px;
+min-height:180px;
+background:#fff;
+border-top:1px solid #DEDEDE;
+ border-radius: 0 0 5px 5px;
+}
+
+
+.btn-round{
+border-radius: 40px;
+-webkit-border-radius: 40px;
+-moz-border-radius: 40px;
+font-size:12px;
+padding-top:2px;
+}
+
+ul.dashboard-list li{
+padding: 7px 0;
+list-style:none;
+border-bottom: 1px solid #EBEBEB;
+border-top: 1px solid white;
+}
+
+ul.dashboard-list a:hover{
+text-decoration:none;
+}
+
+ul.dashboard-list{
+margin:0;
+}
+
+ul.dashboard-list li a span {
+display: inline-block;
+font-size: 18px;
+font-weight: bold;
+margin-right: 10px;
+text-align: right;
+width: 70px;
+zoom: 1;
+}
+
+.dashboard-avatar{
+height: 50px;
+width: 50px;
+padding: 1px;
+float: left;
+margin-left: 15px;
+margin-right: 15px;
+border: 1px solid #EBEBEB;
+}
+    .well {
+    background-color: #FAFAFA;
+    border: 1px solid #EEEEEE;
+   border-radius: 5px 5px 0 0;
+    box-shadow: none !important;
+}
+.well.mini {
+    padding: 7px !important;
+}
+form legend {
+    margin: 15px 0 10px !important;
+}
+.form form {
+    margin: 0 !important;
+    padding: 0 !important;
+}
+.no-bottom-space {
+    margin-bottom: 0 !important;
+    padding-bottom: 0 !important;
+}
+.form .form-actions {
+    margin-top: 0 !important;
+    padding-left: 190px;
+}
+.portlet.box .form .form-actions, .portlet.solid .form .form-actions {
+    margin-bottom: -10px !important;
+    margin-left: -10px !important;
+    margin-right: -10px !important;
+}
+.input-icon input {
+    padding-right: 25px !important;
+}
+.input-icon .input-info, .input-icon .input-error, .input-icon .input-warning, .input-icon .input-success {
+    display: inline-block !important;
+    font-size: 16px;
+    position: relative !important;
+    right: 25px !important;
+    top: 7px;
+}
+.input-icon .input-info {
+    color: #27A9E3;
+}
+.input-icon .input-error {
+    color: #B94A48;
+}
+.input-icon .input-warning {
+    color: #C09853;
+}
+.input-icon .input-success {
+    color: #468847;
+}
+.input-icon.left i {
+    color: #CCCCCC;
+    display: block !important;
+    font-size: 16px;
+    height: 16px;
+    margin: 9px 2px 4px 10px;
+    position: absolute !important;
+    text-align: center;
+    width: 16px;
+    z-index: 1;
+}
+.input-icon.left input {
+    padding-left: 33px !important;
+}
+.portlet {
+    clear: both;
+    margin-bottom: 25px;
+    margin-top: 0;
+    padding: 0;
+}
+.portlet:after, .portlet:before {
+    display: table;
+}
+.portlet-title {
+    border-bottom: 1px solid #EEEEEE;
+    margin-bottom: 15px;
+}
+.portlet-title h4 {
+    display: inline-block;
+    font-size: 18px;
+    font-weight: 400;
+    margin: 0 0 7px;
+    padding: 0;
+}
+.portlet-title h4 i {
+    color: #666666;
+    font-size: 13px;
+    margin-right: 5px;
+}
+.portlet.box.blue .portlet-title h4 > i, .portlet.box.green .portlet-title h4 > i, .portlet.box.grey .portlet-title h4 > i, .portlet.box.yellow .portlet-title h4 > i, .portlet.box.red .portlet-title h4 > i, .portlet.box.purple .portlet-title h4 > i, .portlet.box.light-grey .portlet-title h4 > i {
+    color: #FFFFFF;
+}
+.sortable .portlet .portlet-title {
+    cursor: move;
+}
+.portlet-title .tools, .portlet-title .actions {
+    display: inline-block;
+    float: right;
+    margin: 6px 0 0;
+    padding: 0;
+}
+.portlet-title .tools > a {
+    display: inline-block;
+    height: 16px;
+    margin-left: 5px;
+}
+.portlet-title .dropdown-menu i {
+    color: #000000 !important;
+}
+.portlet-title .tools > a.remove {
+    background-image: url("../img/portlet-remove-icon.png");
+    background-repeat: no-repeat;
+    width: 11px;
+}
+.portlet-title .tools > a.config {
+    background-image: url("../img/portlet-config-icon.png");
+    background-repeat: no-repeat;
+    width: 12px;
+}
+.portlet-title .tools > a.reload {
+    background-image: url("../img/portlet-reload-icon.png");
+    width: 13px;
+}
+.portlet-title .tools > a.expand {
+    background-image: url("../img/portlet-expand-icon.png");
+    width: 14px;
+}
+.portlet-title .tools > a.collapse {
+    background-image: url("../img/portlet-collapse-icon.png");
+    width: 14px;
+}
+.portlet-title .tools > a:hover {
+    opacity: 0.6;
+    text-decoration: none;
+    transition: all 0.1s ease-in-out 0s;
+}
+.portlet-title .actions > .btn-group {
+    margin-top: -12px;
+}
+.portlet-title .actions > .btn {
+    margin-top: -13px;
+    padding: 4px 10px;
+}
+.portlet-title .actions > .btn-group > .btn {
+    margin-top: -1px;
+    padding: 4px 10px;
+}
+.portlet-title .actions > .btn.mini {
+    margin-top: -12px;
+    padding: 4px 10px;
+}
+.portlet-title .pagination.pagination-small {
+    display: inline-block !important;
+    float: right !important;
+    margin: -2px 0 0;
+}
+.portlet-body {
+    clear: both;
+    padding: 0;
+}
+    
+    
+    
+    
+    /******  date picker **/
+    
+    .input-prepend,
+.input-append {
+  margin-bottom: 5px;
+}
+.input-prepend input,
+.input-append input,
+.input-prepend select,
+.input-append select,
+.input-prepend .uneditable-input,
+.input-append .uneditable-input {
+  position: relative;
+  margin-bottom: 0;
+  *margin-left: 0;
+  vertical-align: middle;
+  -webkit-border-radius: 0 3px 3px 0;
+  -moz-border-radius: 0 3px 3px 0;
+  border-radius: 0 3px 3px 0;
+}
+.input-prepend input:focus,
+.input-append input:focus,
+.input-prepend select:focus,
+.input-append select:focus,
+.input-prepend .uneditable-input:focus,
+.input-append .uneditable-input:focus {
+  z-index: 2;
+}
+.input-prepend .uneditable-input,
+.input-append .uneditable-input {
+  border-left-color: #ccc;
+}
+.input-prepend .add-on,
+.input-append .add-on {
+  display: inline-block;
+  width: auto;
+  height: 18px;
+  min-width: 16px;
+  padding: 4px 5px;
+  font-weight: normal;
+  line-height: 18px;
+  text-align: center;
+  text-shadow: 0 1px 0 #ffffff;
+  vertical-align: middle;
+  background-color: #f5f5f5;
+  border: 1px solid #ccc;
+}
+.input-prepend .add-on,
+.input-append .add-on,
+.input-prepend .btn,
+.input-append .btn {
+  margin-left: -1px;
+  -webkit-border-radius: 0;
+  -moz-border-radius: 0;
+  border-radius: 0;
+}
+.input-prepend .active,
+.input-append .active {
+  background-color: #bede9c;
+  border-color: #73a839;
+}
+.input-prepend .add-on,
+.input-prepend .btn {
+  margin-right: -1px;
+}
+.input-prepend .add-on:first-child,
+.input-prepend .btn:first-child {
+  -webkit-border-radius: 3px 0 0 3px;
+  -moz-border-radius: 3px 0 0 3px;
+  border-radius: 3px 0 0 3px;
+}
+.input-append input,
+.input-append select,
+.input-append .uneditable-input {
+  -webkit-border-radius: 3px 0 0 3px;
+  -moz-border-radius: 3px 0 0 3px;
+  border-radius: 3px 0 0 3px;
+}
+.input-append .uneditable-input {
+  border-right-color: #ccc;
+  border-left-color: #eee;
+}
+.input-append .add-on:last-child,
+.input-append .btn:last-child {
+  -webkit-border-radius: 0 3px 3px 0;
+  -moz-border-radius: 0 3px 3px 0;
+  border-radius: 0 3px 3px 0;
+}
+.input-prepend.input-append input,
+.input-prepend.input-append select,
+.input-prepend.input-append .uneditable-input {
+  -webkit-border-radius: 0;
+  -moz-border-radius: 0;
+  border-radius: 0;
+}
+.input-prepend.input-append .add-on:first-child,
+.input-prepend.input-append .btn:first-child {
+  margin-right: -1px;
+  -webkit-border-radius: 3px 0 0 3px;
+  -moz-border-radius: 3px 0 0 3px;
+  border-radius: 3px 0 0 3px;
+}
+.input-prepend.input-append .add-on:last-child,
+.input-prepend.input-append .btn:last-child {
+  margin-left: -1px;
+  -webkit-border-radius: 0 3px 3px 0;
+  -moz-border-radius: 0 3px 3px 0;
+  border-radius: 0 3px 3px 0;
+}
+.search-query {
+  padding-right: 14px;
+  padding-right: 4px \9;
+  padding-left: 14px;
+  padding-left: 4px \9;
+  /* IE7-8 doesn't have border-radius, so don't indent the padding */
+
+  margin-bottom: 0;
+  -webkit-border-radius: 14px;
+  -moz-border-radius: 14px;
+  border-radius: 14px;
+}
+.form-search input,
+.form-inline input,
+.form-container input,
+.form-search textarea,
+.form-inline textarea,
+.form-container textarea,
+.form-search select,
+.form-inline select,
+.form-container select,
+.form-search .help-inline,
+.form-inline .help-inline,
+.form-container .help-inline,
+.form-search .uneditable-input,
+.form-inline .uneditable-input,
+.form-container .uneditable-input,
+.form-search .input-prepend,
+.form-inline .input-prepend,
+.form-container .input-prepend,
+.form-search .input-append,
+.form-inline .input-append,
+.form-container .input-append {
+  display: inline-block;
+  *display: inline;
+  /* IE7 inline-block hack */
+
+  *zoom: 1;
+  margin-bottom: 0;
+}
+.form-search .hide,
+.form-inline .hide,
+.form-container .hide {
+  display: none;
+}
+.form-search label,
+.form-inline label {
+  display: inline-block;
+}
+.form-search .input-append,
+.form-inline .input-append,
+.form-search .input-prepend,
+.form-inline .input-prepend {
+  margin-bottom: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin: 0;
+  font-family: "Arila", Helvetica, sans-serif;
+  color:#3779BB;
+  text-rendering: optimizelegibility;
+}

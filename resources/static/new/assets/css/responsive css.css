@@ -1,0 +1,64 @@
+.tiles article
+{
+	    width: calc(24.33333% - 2.5em);
+}
+
+@media screen and (max-width: 480px)
+{
+	.tiles article
+	{
+		width: 45%;
+		margin: 4.25em 0px 0px 12px;
+		font-size: x-small;
+	}
+		.titles h1
+	{
+	font-size: 18px;
+	margin-bottom: 40px;
+	}
+}
+@media screen and (max-width: 768px)
+{
+	.tiles article
+	{
+		font-size: x-small;
+	}
+	.dataTables_length
+	{
+		float: left;
+	}
+	#example_filter
+	{
+		float: right;
+	}
+	.form-control
+	{
+		width: 100px;
+	}
+}
+
+@media screen and (max-width: 800px)
+{
+	.ms_mar_top
+	{
+		padding-top: 100px;
+	}
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

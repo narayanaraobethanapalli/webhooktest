@@ -1,0 +1,88 @@
+.tiles.main_tiles{
+	margin: unset;
+	display: flex;
+    justify-content: center;
+}
+
+.tiles article {
+    width: calc(20% - 2.5em);
+}
+
+#header nav {
+    top: 1.5em;
+}
+#header nav {
+    top: 1.5em;
+}
+.inner h2{
+    letter-spacing: 0.1em;
+}
+
+.service_icons{
+	height: 60px;
+	transition: .5s;
+}
+
+.Service_Section a{
+	display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 210px;
+    width: 210px;
+    border-radius: 15px;
+    box-shadow: solid 2px 2px 1px;
+    box-shadow: -1px 1px 4px 1px #888888;
+    margin: 10px;
+}
+.tiles.main_tiles.row > *{
+	padding: unset
+}
+.Service_Description{
+	font-size: 0px;
+	transition: .5s;
+	
+	padding: 10px;
+    text-align: center;
+/*     font-weight: 600; */
+	font-family: sans-serif;
+}
+span.service_tittle {
+    margin-top: 20px;
+    font-size: 15px;
+    font-weight: 700;
+    color: #072b51;
+}
+.Service_Section a:hover{
+	color: unset !important;
+}
+
+/* this is for when hover it its shows the dip details on that service */
+.Service_Section a:hover .service_icons{
+	height:0px; 
+}
+.Service_Section a:hover .service_tittle{
+	margin-top: 10px;
+}
+.Service_Section a:hover .Service_Description{
+	font-size: 12px;
+}
+#main.dashboard_Services{
+	height: 80vh;
+    display: flex;
+    align-items: center;
+    padding: unset;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+

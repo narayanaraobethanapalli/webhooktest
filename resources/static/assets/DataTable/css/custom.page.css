@@ -1,0 +1,23 @@
+
+
+.margin-top-cust{
+      margin-top: 2%;
+}	
+
+.mandatory-mark{
+      color:red;
+}
+
+.label-info{
+      color:blue;
+}
+
+.header-text{
+     text-align: center;
+}
+
+.tbl-header{
+     background-color:#bfbfbf;
+     text-align: center;
+     color:black;
+}

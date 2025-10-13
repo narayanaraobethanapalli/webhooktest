@@ -1,0 +1,68 @@
+/* for responsive in eMRT pages */
+@media (max-width: 767px) {
+	
+.Service_Section a {
+	height: 130px;
+	width: 130px;
+}
+.service_icons {
+	height: 40px;
+}
+span.service_tittle {
+	font-size: 10px;
+}
+.Service_Section a:hover .Service_Description {
+    font-size: 7px;
+}
+.selectPTRFailedDates section .row .col-12{
+	display: block !important;
+}
+.selectPTRFailedDates section .row .col-12 .newButtonStyle{
+	margin-top: 20px;
+}
+#footer {
+	position:fixed;
+    bottom: 0px;
+}
+.setTableStyle {
+    justify-content: unset !important;
+    overflow: auto;
+}
+div#mainContainer {
+    margin-top: 100px;
+    margin-bottom: 50px;
+}
+
+#main.selectPTRFailedDates {
+    margin-top: 100px;
+}
+
+
+article.style1,article.style2 ,article.style3 ,article.style4, article.style5, article.style6, article.style7, article.style8, article.style9, article.style10, article.style11, article.style12, article.style13{
+	width:unset !important; 
+}
+.newStyle#header {
+    height: auto;
+}
+.boxShadow .row .col-12{
+	flex-direction: column;
+}
+
+#main{
+	margin-bottom: 40px;
+}
+.newResponsive{
+	    justify-content:unset !important;
+	    overflow: auto;
+}
+
+
+
+
+
+
+
+
+
+
+}

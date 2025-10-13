@@ -1,0 +1,95 @@
+.setTableStyle table th{
+	font-weight: 700;
+}
+
+.setTableStyle .table-striped th, td {
+    font-size: 14px;
+    text-align: center;       /* Horizontal alignment */
+  	vertical-align: middle;   /* Vertical alignment */
+}
+.setTableStyle .table>:not(caption)>*>* {
+    padding: unset;
+}
+
+.setTableStyle table th {
+	padding: 6px 10px !important;
+}
+
+.setTableStyle table td {
+    padding: 8px 6px !important;
+}
+div#mainContainer.table-container.newStyling div section .mb-1.mt-1{
+    border: 1px;
+    transition: height 1s ease;
+    background-color: #ffffff !important;
+    box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 1px 3px 1px;
+    height: auto;
+    transition: 2s;
+}
+
+/* this is for close smothly when click close btn */
+.closeitwhenclick{
+	height: auto;
+/* 	height: 36px !important; */
+	transition: 2s;
+    overflow: hidden;
+/*     animation: shrinkHeight 1s ease-in-out forwards; */
+/*     transition: height 1s ease; */
+}
+
+div#mainContainer.table-container.newStyling div section .mb-1.mt-1 div:nth-child(1) span:nth-child(1){
+	color: #031035;
+    font-size: 17px;
+    padding: 2px;
+    font-weight: 700;
+}
+div#mainContainer.table-container.newStyling div section .mb-1.mt-1 div:nth-child(2){
+	background-color: #f8f7ff !important;
+	padding-right: unset;
+}
+
+div#mainContainer.table-container.newStyling div section .mb-1.mt-1 div:nth-child(4){
+	background-color: #f8f7ff !important;
+	padding-right: unset;
+}
+
+div#mainContainer.table-container.newStyling div section .tabs-style-underline nav li a::after {
+    background: unset;
+}
+
+div#mainContainer.table-container.newStyling div section .tabs nav li a {
+    color: #255d64;
+}
+div#mainContainer.table-container.newStyling div section .tabs nav li a:hover {
+    color: #0d3439 !important;
+}
+
+div#mainContainer.table-container.newStyling div section .tabs nav li.tab-current a {
+    color: #072b51;
+    background: #dac4f7;
+}
+
+input[type="text"], input[type="password"], input[type="email"], input[type="tel"], select, textarea {
+    width: 98%;
+}
+
+.opencloseBTN {
+    background-color: #006b8f;
+}
+
+.field_tittle span {
+    letter-spacing: unset;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
